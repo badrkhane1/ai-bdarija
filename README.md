@@ -6,12 +6,11 @@
 
 ## شنو غادي تلقى هنا؟
 - شروحات مبسطة لأدوات ومفاهيم الذكاء الاصطناعي
-- Prompts جاهزة بالداريجة
+- [Prompts جاهزة بالداريجة](prompts.md)
 - أفكار وتطبيقات عملية للأساتذة وصناع المحتوى
 
 ## تابعنا
 - Facebook: https://www.facebook.com/profile.php?id=61596405270128
-- Instagram: https://www.instagram.com/ai.bdarija.academy/
 - YouTube: https://www.youtube.com/@aibdarijaacademy
 - Threads: https://www.threads.com/@ai.bdarija.academy
 - X: https://x.com/aibdarijam
